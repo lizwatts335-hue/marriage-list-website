@@ -21,3 +21,13 @@
   .pillar-gallery-card{grid-column:2;grid-row:2}
   .pillar-gallery img:nth-child(4),.pillar-gallery img:nth-child(5){display:none}
 }
+
+.login-link{font-weight:700;color:var(--navy);white-space:nowrap}
+.login-link:hover{color:var(--teal)}
+.subscription-management{display:flex;align-items:center;justify-content:space-between;gap:24px;margin-top:28px;padding:24px 28px;border:1px solid var(--line);border-radius:22px;background:var(--white);box-shadow:0 5px 20px rgba(15,59,99,.05)}
+.subscription-management .eyebrow{margin-bottom:8px}
+.subscription-management h3{margin:0 0 6px;font-family:"Playfair Display",serif;font-size:27px;color:var(--navy)}
+.subscription-management p:not(.eyebrow){margin:0;color:var(--muted);font-size:14px}
+.subscription-status{padding:11px 15px;border-radius:999px;background:var(--mist);color:var(--teal);font-size:12px;font-weight:700;white-space:nowrap}
+.footer-meta{display:flex;align-items:center;gap:20px}
+@media(max-width:800px){.subscription-management{display:block}.subscription-status{display:inline-block;margin-top:16px}.footer-meta{width:100%;justify-content:space-between}}
