@@ -9,6 +9,7 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet" />
     <link rel="stylesheet" href="styles.css" />
+    <link rel="stylesheet" href="enhancements.css" />
   </head>
   <body>
     <header class="site-header">
@@ -37,22 +38,9 @@
           </div>
           <p class="coming-soon-note">The app is coming soon.</p>
         </div>
-        <div class="hero-card" aria-label="Marriage List app preview">
-          <div class="floating-heart">♡</div>
-          <div class="phone-preview">
-            <div class="phone-top"><span>Marriage List</span><span>•••</span></div>
-            <div class="preview-gradient">
-              <p class="preview-kicker">Welcome back</p>
-              <h2>Your marriage,<br />one step at a time.</h2>
-              <div class="progress-ring">0%<small>complete</small></div>
-            </div>
-            <div class="preview-body">
-              <div class="preview-button">Start communication</div>
-              <p class="preview-label">Today’s list</p>
-              <div class="preview-row"><span class="dot communication"></span>Check in with each other <span>›</span></div>
-              <div class="preview-row"><span class="dot affection"></span>Notice what went well <span>›</span></div>
-            </div>
-          </div>
+        <div class="hero-visual">
+          <img src="assets/couple-hero.webp" alt="A couple laughing together" />
+          <div class="visual-badge"><span>♥</span><strong>Built for real life</strong><small>Small steps. Better conversations.</small></div>
         </div>
       </section>
 
@@ -67,8 +55,14 @@
         </div>
       </section>
 
+      <section class="therapy-note section-shell">
+        <div class="therapy-icon">♡</div>
+        <div><p class="eyebrow">Support, not a substitute</p><h2>Marriage List is not therapy—and it will never pretend to be.</h2><p>It is a relationship-strengthening tool with guided activities, reflection, and practical conversations. When you need clinical care, a licensed therapist remains the right resource.</p></div>
+      </section>
+
       <section class="pillars section-shell" id="pillars">
         <div class="section-heading"><div><p class="eyebrow">The Marriage List framework</p><h2>Five pillars for a stronger marriage.</h2></div><p>Each pillar gives couples a practical place to begin—and a shared language for growing together.</p></div>
+        <div class="pillar-gallery"><img src="assets/couple-coffee.webp" alt="A couple laughing together at home" /><img src="assets/couple-kiss.webp" alt="A couple sharing an affectionate moment" /><div class="pillar-gallery-card"><span>♥</span><p>Every relationship has its own story.</p><small>The pillars give couples a place to begin together.</small></div><img src="assets/couple-hug.webp" alt="A couple sharing a warm hug" /><img src="assets/couple-older.webp" alt="An older couple sharing a kiss at the beach" /></div>
         <div class="pillar-grid">
           <article class="pillar communication"><span class="pillar-number">01</span><h3>Communication</h3><p>Make it easier to listen, speak honestly, and feel understood.</p><span class="pillar-arrow">→</span></article>
           <article class="pillar conflict"><span class="pillar-number">02</span><h3>Conflict Management</h3><p>Practice healthy disagreement, repair quickly, and keep respect present.</p><span class="pillar-arrow">→</span></article>
@@ -78,9 +72,28 @@
         </div>
       </section>
 
+      <section class="pricing section-shell" id="pricing">
+        <div class="section-heading"><div><p class="eyebrow">Simple, transparent pricing</p><h2>Start free. Go deeper when you’re ready.</h2></div><p>Explore the assessment and free activities before deciding whether a subscription is right for you.</p></div>
+        <div class="price-grid">
+          <article class="price-card"><p class="price-label">Free</p><h3>$0</h3><p class="price-detail">Try Marriage List at your own pace.</p><ul><li>Free download</li><li>Relationship assessment</li><li>Free activities and tools</li></ul><button class="button button-outline" data-coming-soon>Get started</button></article>
+          <article class="price-card featured"><span class="popular">Most flexible</span><p class="price-label">Monthly</p><h3>$8.99 <small>/ month</small></h3><p class="price-detail">For couples who want ongoing support.</p><ul><li>Full Marriage List experience</li><li>Personalized recommendations</li><li>Cancel anytime</li></ul><button class="button" data-coming-soon>Coming soon</button></article>
+          <article class="price-card"><p class="price-label">Annual</p><h3>$49.99 <small>/ year</small></h3><p class="price-detail">The best value for a year of growth.</p><ul><li>Everything in Monthly</li><li>One simple yearly payment</li><li>Save over monthly pricing</li></ul><button class="button button-outline" data-coming-soon>Coming soon</button></article>
+        </div>
+      </section>
+
+      <section class="personalized section-shell">
+        <div class="personalized-art"><img class="personalized-photo" src="assets/couple-kiss.webp" alt="A couple sharing an affectionate moment" /><div class="mini-card"><span class="mini-dot communication"></span><strong>Communication</strong><small>Your next step: listen first</small></div><div class="mini-card"><span class="mini-dot affection"></span><strong>Affection</strong><small>A small gesture can go a long way</small></div></div>
+        <div><p class="eyebrow">Personalized for your relationship</p><h2>Because no two marriages need the exact same next step.</h2><p>Marriage List uses your assessment and your progress to help surface the areas most worth your attention. It offers a starting point—not a diagnosis, and never a replacement for therapy.</p></div>
+      </section>
+
+      <section class="real-life section-shell">
+        <div class="section-heading"><div><p class="eyebrow">Made for real life</p><h2>Every season of marriage is worth strengthening.</h2></div><p>Marriage List is designed for the ordinary days, the growing seasons, and the memories you build together.</p></div>
+        <div class="real-life-grid"><figure><img src="assets/family-lake.png" alt="A family together beside a mountain lake" /><figcaption>Connection grows in the life you’re already living.</figcaption></figure><figure><img src="assets/family-sunset.png" alt="A family sharing a playful moment outdoors at sunset" /><figcaption>Small moments become the story of your family.</figcaption></figure></div>
+      </section>
+
       <section class="story section-shell" id="story">
         <div class="story-card"><p class="eyebrow">Our story</p><h2>Marriage List began with a real marriage and a simple question.</h2><p>How can two people better understand what the other needs—and make that understanding part of everyday life?</p><p>Created by Robert and Linda, Marriage List grew from their personal experience and a belief that every marriage can become stronger through understanding and effective communication.</p><a class="text-link" href="#app">Learn more about Marriage List <span>→</span></a></div>
-        <div class="story-accent"><span>♥</span><p>Better conversations.<br />Stronger connection.</p></div>
+        <div class="story-photos"><img src="assets/couple-coffee.webp" alt="A couple laughing together over coffee" /><img src="assets/couple-hug.webp" alt="A couple sharing a warm hug" /><div class="story-photo-caption"><span>♥</span><p>Better conversations.<br />Stronger connection.</p></div></div>
       </section>
 
       <section class="cta section-shell">
